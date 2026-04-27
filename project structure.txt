@@ -1,0 +1,10 @@
+jr-cosmetics/
+ ├── frontend/
+ │   ├── index.html
+ │   ├── style.css
+ │   ├── app.js
+ │
+ ├── backend/
+ │   ├── server.js
+ │   ├── package.json
+ │   ├── .env
